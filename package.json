@@ -1,0 +1,24 @@
+{
+  "name": "modules",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DavidXit7/ejercicios_transferencia_operadores_modernos_js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DavidXit7/ejercicios_transferencia_operadores_modernos_js/issues"
+  },
+  "homepage": "https://github.com/DavidXit7/ejercicios_transferencia_operadores_modernos_js#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
